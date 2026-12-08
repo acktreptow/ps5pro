@@ -926,8 +926,8 @@
     "psStudios": false,
     "psvr2": false,
     "release": "December 1, 2026",
-    "hasShipped": false,
-    "metacritic": 0
+    "hasShipped": true,
+    "metacritic": 75
   },
   {
     "name": "Hellblade 3: Senua",
