@@ -244,6 +244,18 @@
     "metacritic": 0
   },
   {
+    "name": "Bioshock Remake",
+    "id": "Bioshock",
+    "genre": "First-Person Shooter",
+    "developer": "Certain Affinity & Lightkeeper",
+    "publisher": "2K",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "2028",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "Biped 2",
     "id": "Biped 2",
     "urlPath": "biped-2",
