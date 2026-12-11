@@ -1808,6 +1808,18 @@
     "metacritic": 58
   },
   {
+    "name": "Project Sanguis",
+    "id": "Project Sanguis",
+    "genre": "Horror",
+    "developer": "Unbound",
+    "publisher": "Shift Up",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "TBD",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "Project Songbird",
     "id": "Songbird",
     "genre": "Psychological Horror",
