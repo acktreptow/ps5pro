@@ -244,14 +244,26 @@
     "metacritic": 0
   },
   {
-    "name": "Bioshock Remake",
-    "id": "Bioshock",
+    "name": "Bioshock",
+    "id": "Bioshock Remake",
     "genre": "First-Person Shooter",
     "developer": "Certain Affinity & Lightkeeper",
     "publisher": "2K",
     "psStudios": false,
     "psvr2": false,
-    "release": "2028",
+    "release": "Early 2028",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
+    "name": "Bioshock: Memento Mori",
+    "id": "Bioshock MM",
+    "genre": "First-Person Shooter",
+    "developer": "Lightkeeper",
+    "publisher": "2K",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "TBD",
     "hasShipped": false,
     "metacritic": 0
   },
