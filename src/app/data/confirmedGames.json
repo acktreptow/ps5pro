@@ -142,5 +142,17 @@
     "release": "January 15, 2027",
     "hasShipped": false,
     "metacritic": 0
+  },
+  {
+    "name": "The Witcher 4",
+    "id": "Witcher 4",
+    "genre": "Action RPG",
+    "developer": "CD Projekt Red",
+    "publisher": "CD Projekt",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "2028",
+    "hasShipped": false,
+    "metacritic": 0
   }
 ]
