@@ -720,6 +720,18 @@
     "metacritic": 77
   },
   {
+    "name": "Tales Of The Abyss Reprise",
+    "id": "ToTA",
+    "genre": "Action JRPG",
+    "developer": "Bandai Namco Studios",
+    "publisher": "Bandai Namco",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "2027",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "Terminator: Survivors",
     "id": "Terminator Survivors",
     "genre": "Action-Adventure",
