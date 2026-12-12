@@ -720,6 +720,18 @@
     "metacritic": 0
   },
   {
+    "name": "Star Wars: KOTOR",
+    "id": "Star Wars: Knights of the Old Republic",
+    "genre": "Action RPG",
+    "developer": "Saber Interactive",
+    "publisher": "Saber Interactive",
+    "psStudios": false,
+    "psvr2": true,
+    "release": "TBD",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "Star Wars: TFTGE",
     "id": "Star Wars: Tales from the Galaxy's Edge",
     "genre": "VR FPS Action-Adventure",
