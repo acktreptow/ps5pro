@@ -432,6 +432,18 @@
     "metacritic": 0
   },
   {
+    "name": "Judas",
+    "id": "Judas",
+    "genre": "First-Person Shooter",
+    "developer": "Ghost Story Games",
+    "publisher": "Ghost Story Games",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "2027",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "Kena: Scars Of Kosmora",
     "id": "Kena 2",
     "genre": "Action-Adventure",
