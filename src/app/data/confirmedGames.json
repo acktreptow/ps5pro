@@ -178,5 +178,17 @@
     "release": "2027",
     "hasShipped": false,
     "metacritic": 0
+  },
+  {
+    "name": "Warrants: Ready Or Not",
+    "id": "Warrants",
+    "genre": "Tactical FPS",
+    "developer": "Free Range Games",
+    "publisher": "Void Publishing",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "2027",
+    "hasShipped": false,
+    "metacritic": 0
   }
 ]
