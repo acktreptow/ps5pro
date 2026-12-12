@@ -1556,6 +1556,18 @@
     "metacritic": 0
   },
   {
+    "name": "One Button Arcade",
+    "id": "One Button Arcade",
+    "genre": "Arcade",
+    "developer": "Booster Box",
+    "publisher": "Booster Box",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "November 6, 2026",
+    "hasShipped": true,
+    "metacritic": 0
+  },
+  {
     "name": "OneTry",
     "id": "OneTry",
     "urlPath": "onetry",
