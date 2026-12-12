@@ -540,6 +540,18 @@
     "metacritic": 0
   },
   {
+    "name": "Dawnfire",
+    "id": "Dawnfire",
+    "genre": "Action-Adventure, RPG",
+    "developer": "ProbablyMonsters",
+    "publisher": "ProbablyMonsters",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "TBD",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "Dead Rising Wreckoning",
     "id": "Death Rising 5",
     "genre": "Zombie Paradise Action",
