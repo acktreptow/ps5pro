@@ -48,6 +48,18 @@
     "metacritic": 0
   },
   {
+    "name": "Back 4 Blood 2",
+    "id": "B4B2",
+    "genre": "Zombie FPS",
+    "developer": "Turtle Rock Studios",
+    "publisher": "Turtle Rock Studios",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "May 27, 2027",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "Black Myth: Zhong Kui",
     "id": "BM: ZK",
     "genre": "Action RPG",
