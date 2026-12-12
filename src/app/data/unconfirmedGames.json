@@ -36,6 +36,18 @@
     "metacritic": 73
   },
   {
+    "name": "Armored Core: PV",
+    "id": "Armored Core 7",
+    "genre": "Mech Action",
+    "developer": "FromSoftware",
+    "publisher": "Bandai Namco",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "2027",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "Atomic Heart 2",
     "id": "Atomic Heart 2",
     "genre": "First-Person Shooter",
