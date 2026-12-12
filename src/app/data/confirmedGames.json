@@ -96,6 +96,18 @@
     "metacritic": 0
   },
   {
+    "name": "Injustice 3",
+    "id": "Injustice 3",
+    "genre": "2D Fighter",
+    "developer": "NetherRealm Studios",
+    "publisher": "Warner Bros. Games",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "April 27, 2027",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "Maneater 2",
     "id": "M2",
     "genre": "Action RPG",
