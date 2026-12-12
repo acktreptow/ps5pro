@@ -1868,6 +1868,18 @@
     "metacritic": 60
   },
   {
+    "name": "Quadrillion Carrots",
+    "id": "Quadrillion Carrots",
+    "genre": "Simulation, Farming",
+    "developer": "TryMyGames",
+    "publisher": "Own It Solutions",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "December 3, 2026",
+    "hasShipped": true,
+    "metacritic": 0
+  },
+  {
     "name": "Quantum Error",
     "id": "Quantum Error",
     "urlPath": "quantum-error",
