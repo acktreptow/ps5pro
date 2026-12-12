@@ -144,6 +144,18 @@
     "metacritic": 0
   },
   {
+    "name": "The Simpsons: Hit & Run",
+    "id": "Simpsons: Hit & Run",
+    "genre": "Action-Adventure, Driving",
+    "developer": "Beenox",
+    "publisher": "Activision",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "Summer 2027",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "The Witcher 4",
     "id": "Witcher 4",
     "genre": "Action RPG",
