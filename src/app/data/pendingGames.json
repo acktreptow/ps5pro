@@ -123,6 +123,18 @@
     "extraInfo": "Any Pro enhancements are essentially imperceptible during general gameplay. For example, both base PS5 and Pro run at a locked 60fps, in SDR, with the same graphics presets for settings like LoDs, depth of field etc. Fortunately, both consoles also render a very 4K-like image (Pro could be slightly higher), with shimmering/aliasing only being particularly noticeable on traffic lights."
   },
   {
+    "name": "Ancestors: The Humankind Odyssey",
+    "id": "Ancestors",
+    "genre": "Survival, Crafting",
+    "developer": "Panache Digital Games",
+    "publisher": "Fictions",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "December 8, 2026",
+    "hasShipped": true,
+    "metacritic": 0
+  },
+  {
     "name": "Ancient Farm",
     "id": "Ancient Farm",
     "genre": "Simulation, Farming",
