@@ -484,6 +484,18 @@
     "metacritic": 0
   },
   {
+    "name": "Chained Wheels",
+    "id": "Chained Wheels",
+    "genre": "Co-Op Driving",
+    "developer": "Karga Games",
+    "publisher": "Karga Games",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "TBD",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "Citizen Vigilante",
     "id": "Citizen Vigilante",
     "genre": "First-Person Shooter",
