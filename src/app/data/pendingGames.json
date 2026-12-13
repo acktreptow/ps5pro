@@ -990,6 +990,18 @@
     "metacritic": 0
   },
   {
+    "name": "Gas N Cars",
+    "id": "Gas N Cars",
+    "genre": "Simulation, Sandbox",
+    "developer": "Yorf Studio",
+    "publisher": "Kalank Games",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "TBD",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "Gear.Club Unlimited 3",
     "id": "Gear Club 3",
     "genre": "Racing, Simulation",
