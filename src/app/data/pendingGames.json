@@ -43,6 +43,18 @@
     "metacritic": 82
   },
   {
+    "name": "Abandoned",
+    "id": "Abandoned",
+    "genre": "Horror",
+    "developer": "Blue Box",
+    "publisher": "Blue Box",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "2027",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "ActionCam: SC",
     "pageTitle": "ActionCam: Supernatural Case",
     "id": "ActionCam",
