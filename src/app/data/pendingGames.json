@@ -1209,6 +1209,18 @@
     "metacritic": 0
   },
   {
+    "name": "IGTAP: An Incremental Game That's Also a Platformer",
+    "id": "IGTAP",
+    "genre": "2D Platformer, Adventure",
+    "developer": "Pepper Tango Games",
+    "publisher": "Axyos Games",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "January 29, 2027",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "Into the Dead: Our Darkest Days",
     "id": "Into the Dead",
     "genre": "2.5D Survival, Horror",
