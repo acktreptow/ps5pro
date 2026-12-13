@@ -12,6 +12,18 @@
     "metacritic": 0
   },
   {
+    "name": "Alien Trilogy",
+    "id": "Alien Trilogy",
+    "genre": "FPS, Horror",
+    "developer": "Nightdive Studios",
+    "publisher": "Atari",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "2027",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "Alien: Isolation 2",
     "id": "A: I2",
     "genre": "Survival Horror",
