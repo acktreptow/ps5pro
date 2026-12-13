@@ -1474,6 +1474,18 @@
     "extraInfo": "Removes the resolution, performance and visual quality modes seen in base PS5 for just one Pro mode. PSSR renders a sharper image than even base PS5 resolution mode (especially grass, which is now 3D during gameplay in more zoomed in cameras), but it causes certain assets like crowd handrails to be more shimmery/unstable. All cutscenes/instant replays are now also 60fps like in base PS5 performance mode and gameplay is a locked 60fps."
   },
   {
+    "name": "Memory Of Memorie: A Chill Story",
+    "id": "Memory of Memorie",
+    "genre": "Visual Novel, Casual",
+    "developer": "BeXide",
+    "publisher": "Axyos Games",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "March 2027",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "Mercenary Corps",
     "id": "MC",
     "genre": "First-Person Shooter",
