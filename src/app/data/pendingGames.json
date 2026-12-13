@@ -1385,6 +1385,18 @@
     "metacritic": 0
   },
   {
+    "name": "Llamalandia",
+    "id": "Llamalandia",
+    "genre": "Adventure, Building",
+    "developer": "Paramo Games",
+    "publisher": "Raw Fury",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "TBD",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "Lonely Hospital",
     "id": "Lonely Hospital",
     "urlPath": "lonely-hospital",
