@@ -937,6 +937,18 @@
     "metacritic": 60
   },
   {
+    "name": "Fossilfuel 3",
+    "id": "Fossilfuel 3",
+    "genre": "Action, Horror",
+    "developer": "DangerousBob Studio",
+    "publisher": "DangerousBob Studio",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "January 11, 2027",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "Fractal Space",
     "id": "Fractal Space",
     "urlPath": "fractal-space",
