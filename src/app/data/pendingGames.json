@@ -978,6 +978,18 @@
     "extraInfo": "Base PS5 has the same 2 modes with the same target framerates and graphics settings breakdown. However, base PS5 only renders at 2070p."
   },
   {
+    "name": "Gachiakuta: Breakout",
+    "id": "Gachiakuta: Breakout",
+    "genre": "Action RPG",
+    "developer": "Com2uS",
+    "publisher": "Com2uS",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "TBD",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "Gear.Club Unlimited 3",
     "id": "Gear Club 3",
     "genre": "Racing, Simulation",
