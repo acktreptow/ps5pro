@@ -399,6 +399,18 @@
     "metacritic": 0
   },
   {
+    "name": "Buy The Game, I Have a Gun 2: Online Open World",
+    "id": "Buy The Game, I Have a Gun 2: Online Open World",
+    "genre": "Action, Shooter",
+    "developer": "Kimulator's Films",
+    "publisher": "Kimulator's Films",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "January 22, 2027",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "Car Simulator: Driving School",
     "id": "CS:DS",
     "genre": "Simulation, Driving",
