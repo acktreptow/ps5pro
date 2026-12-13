@@ -1652,6 +1652,18 @@
     "metacritic": 0
   },
   {
+    "name": "Nightmare Tapes: Nuntius",
+    "id": "Nightmare Tapes: Nuntius",
+    "genre": "VR Horror",
+    "developer": "Turey Studios",
+    "publisher": "Turey Studios",
+    "psStudios": false,
+    "psvr2": true,
+    "release": "TBD",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "Nomad Drive",
     "id": "Nomad Drive",
     "genre": "Driving, Survival",
