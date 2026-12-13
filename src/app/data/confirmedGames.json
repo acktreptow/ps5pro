@@ -120,6 +120,18 @@
     "metacritic": 0
   },
   {
+    "name": "Iron Man",
+    "id": "Iron Man",
+    "genre": "Cinematic Action-Adventure",
+    "developer": "Motive Studio",
+    "publisher": "Electronic Arts",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "2027",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "Maneater 2",
     "id": "M2",
     "genre": "Action RPG",
