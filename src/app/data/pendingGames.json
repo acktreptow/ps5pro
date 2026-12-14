@@ -2445,6 +2445,18 @@
     "metacritic": 0
   },
   {
+    "name": "Sword And Fairy: The Twin Blades",
+    "id": "Sword and Fairy",
+    "genre": "Turn-Based RPG",
+    "developer": "Up Software",
+    "publisher": "Denmu Editions",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "May 28, 2027",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "Tailbreak",
     "id": "Tailbreak",
     "genre": "On-Rails Shooter",
