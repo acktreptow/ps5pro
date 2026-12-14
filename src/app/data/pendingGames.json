@@ -2894,6 +2894,18 @@
     "extraInfo": "There's currently no Pro patch, but Mighty Eyes's roadmap confirmed that one is coming sometime after July 2025. This will come with exclusive 'visual enhancements and effects to bring more fidelity and realism to each world', so expect more than just a resolution bump. A 60fps resolution mode that uses 'repositional' reprojection is also coming to both Pro and base PS5. Considering Pro's extra power and drop in framerate, resolution mode should be able to push PSVR2's screen to its maximum resolution of 2000 x 2040 per eye. Finally, it's currently unknown if an 120fps native mode will also be added with these enhancements."
   },
   {
+    "name": "Wardogs",
+    "id": "Wardogs",
+    "genre": "Tactical MP FPS",
+    "developer": "Bulkhead",
+    "publisher": "Team17",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "2028",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "We Die Standing",
     "id": "WDS",
     "genre": "Shooter",
