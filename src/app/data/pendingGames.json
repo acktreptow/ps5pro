@@ -1688,6 +1688,18 @@
     "metacritic": 0
   },
   {
+    "name": "Nova Origin",
+    "id": "Nova Origin",
+    "genre": "Strategy, City Builder",
+    "developer": "ZapNova Games",
+    "publisher": "ZapNova Games",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "TBD",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "One Button Arcade",
     "id": "One Button Arcade",
     "genre": "Arcade",
