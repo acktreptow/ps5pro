@@ -220,7 +220,7 @@
     "publisher": "Grove Street Games",
     "psStudios": false,
     "psvr2": false,
-    "release": "2026",
+    "release": "TBD",
     "hasShipped": false,
     "metacritic": 0
   },
@@ -256,15 +256,15 @@
     "metacritic": 0
   },
   {
-    "name": "Better Chaos",
+    "name": "Better Chaos: Tidy Up the Supermarket",
     "id": "BC",
     "genre": "Simulation, Shop Keeper",
     "developer": "Exanticx Studio",
     "publisher": "Exanticx Studio",
     "psStudios": false,
     "psvr2": false,
-    "release": "TBD",
-    "hasShipped": false,
+    "release": "November 30, 2026",
+    "hasShipped": true,
     "metacritic": 0
   },
   {
