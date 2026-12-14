@@ -2142,6 +2142,18 @@
     "extraInfo": "Both Pro and base PS5 run at 60fps. However, Pro renders at a native 4K whereas base PS5 renders at upscaled 4K (internal res before upscaled 4K output unknown)."
   },
   {
+    "name": "Rescue Drone Simulator: Second Chance",
+    "id": "RDS: SC",
+    "genre": "Simulation, Flying",
+    "developer": "The Farm 51",
+    "publisher": "Anraga Studios",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "Q1 2027",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "Retrieval",
     "id": "Retrieval",
     "urlPath": "retrieval",
