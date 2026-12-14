@@ -2838,6 +2838,18 @@
     "metacritic": 0
   },
   {
+    "name": "Voivod: The Nuclear Warrior",
+    "id": "Voivod: The Nuclear Warrior",
+    "genre": "Metroidvania",
+    "developer": "Chaosmonger Studio",
+    "publisher": "Chaosmonger Studio",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "TBD",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "WPCA: World Phasebound Control Authority",
     "id": "WPCA",
     "genre": "Action RPG",
