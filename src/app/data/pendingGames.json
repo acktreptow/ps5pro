@@ -2493,6 +2493,18 @@
     "metacritic": 0
   },
   {
+    "name": "The Backrooms Company",
+    "id": "Backrooms Company",
+    "genre": "Co-Op Horror",
+    "developer": "Feas",
+    "publisher": "Axyos Games",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "March 2027",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "The Eminence In Shadow: Phantom Echoes",
     "id": "Eminence in Shadow",
     "genre": "Action, Roguelite",
