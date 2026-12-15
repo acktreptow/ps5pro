@@ -2690,7 +2690,7 @@
     "pageTitle": "Grand Theft Auto VI",
     "id": "GTA 6",
     "urlPath": "grand-theft-auto-6",
-    "genre": "Action-Adventure",
+    "genre": "Cinematic Action-Adventure",
     "developer": "Rockstar Games",
     "publisher": "Rockstar Games",
     "psStudios": false,
@@ -2700,11 +2700,11 @@
     "metacritic": 98,
     "pssr": true,
     "rt": true,
-    "rtTypes": "Ray traced global illumination and reflections on both rough/smooth surfaces, as well as RT shadows (exclusive to Pro).",
+    "rtTypes": "Ray traced global illumination and reflections on both rough/smooth surfaces. RT shadows (exclusive to Pro).",
     "resolution": "1440p to 4K PSSR2",
     "fps": "30fps",
-    "extraInfo": "Both Pro and base PS5 have 1 mode that target 30fps. In general gameplay, Pro's framerate is a basically locked 30fps with perfect frame pacing. However, it can dip into the mid 20s for a few seconds in extreme edge cases, like a rampage where cars are frequently blowing up into many pieces, or when high-density crowds suddenly switch to more advanced AI behavior (e.g. NPCs sitting/walking in an airport to then running/finding cover in tight spaces from gunfire). Unfortunately, base PS5 can suffer prolonged 1-5fps dips in general gameplay such as driving (especially at fast speeds) and dips further into the low 20s in the more extreme edge cases.",
-    "extraInfo2": "Pro also has 2 significant image quality upgrades. While both consoles internally render at 1440p before upscaling to 4K, Pro's superior PSSR2 upscaling resolves a far sharper, more 4K-like image that's also cleaner and more stable than base PS5 (upscaled via Rockstar's own TAA solution). Pro can still suffer from RT noise (especially on rough surfaces), artifacting, and ghosting too though, especially compared to other Pro titles that use PSSR2. Finally, while both Pro and base PS5 use RTGI and RT reflections, Pro also uses RT Shadows, which are far more accurate/sharper than the traditional shadow maps on base PS5. While still good in their own right, these shadows maps introduce issues like sawtooth edges that aren't present on Pro."
+    "extraInfo": "Both Pro and base PS5 have 1 mode that target 30fps. In general gameplay, Pro's framerate is a basically locked 30fps with perfect frame pacing. However, it can dip into the mid 20s for a few seconds in extreme edge cases, like a rampage where cars are frequently blowing up into many pieces, or when high-density crowds suddenly switch to more advanced AI behavior (e.g. NPCs sitting/walking in an airport to then running/finding cover in tight spaces from gunfire). Unfortunately, base PS5 can suffer prolonged 1-5fps dips in general gameplay such as driving fast and dips further into the low 20s in the more extreme edge cases.",
+    "extraInfo2": "Pro also has 2 big image quality upgrades. While both consoles internally render at 1440p then upscale to 4K, Pro's superior PSSR2 upscaling resolves a far sharper, more 4K-like image than base PS5 (upscaled via Rockstar's own TAA solution), which can look soft. However, both consoles can suffer from RT noise (especially rough surfaces), artifacting, and ghosting. Finally, while both use RTGI/reflections, Pro also uses RT Shadows, which are more accurate/sharper than base PS5's traditional shadow maps. Though still good, shadows maps can cause issues like sawtooth edges that aren't on Pro. Pro's RT reflections are also slightly better due to its sharper IQ."
   },
   {
     "name": "Halo: Campaign Evolved",
