@@ -4822,6 +4822,25 @@
     "extraInfo": "Fidelity Pro is sharper/more stable than Performance Pro, but PSSR1 in general resolves more detail than the FSR upscaling utilized in every base PS5 mode (improved further with PSSR2). Especially in motion with less aliasing etc, but PSSR1 can be noisier in stills (fixed with PSSR2). Performance Pro mode has much sharper RT reflections than base PS5 Performance RT mode. Fidelity Pro RT reflections look even less aliased as they're full resolution and its RTAO has more contact shadows - adding depth to assets all over the screen."
   },
   {
+    "name": "Rayman Legends Retold",
+    "id": "Rayman Legends",
+    "urlPath": "rayman-legends-retold",
+    "genre": "Platformer, Adventure",
+    "developer": "Ubi Milan & Montpellier",
+    "publisher": "Ubisoft",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "December 3, 2026",
+    "hasShipped": true,
+    "metacritic": 83,
+    "pssr": true,
+    "rt": true,
+    "rtTypes": "Ray traced reflections",
+    "resolution": "1440p+ to 4K PSSR2",
+    "fps": "60fps",
+    "extraInfo": "While Pro can use PSSR2 or FSR3 to upscale to 4K, PSSR2 resolves a sharper, cleaner, and more stable image, while still maintaining a basically locked 60fps (can suffer single frame drops in the hub). There's therefore no reason to choose FSR3. Base PS5 also has a stable 60fps and utilizes RT reflections. However, base PS5's roughly 1440p internal res is slightly lower than Pro and it can only upscale to 4K via FSR3, which leads to slightly softer/more aliased IQ (especially in motion)."
+  },
+  {
     "name": "Ready Or Not",
     "pageTitle": "Ready or Not",
     "id": "Ready or Not",

@@ -144,18 +144,6 @@
     "metacritic": 0
   },
   {
-    "name": "Rayman Legends Retold",
-    "id": "Rayman Legends",
-    "genre": "Platformer, Adventure",
-    "developer": "Ubisoft Milan",
-    "publisher": "Ubisoft",
-    "psStudios": false,
-    "psvr2": false,
-    "release": "December 3, 2026",
-    "hasShipped": true,
-    "metacritic": 83
-  },
-  {
     "name": "Romancing Saga 3: DU",
     "id": "Romancing SaGa 3",
     "genre": "JRPG",
