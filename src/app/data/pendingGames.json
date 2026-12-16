@@ -1056,6 +1056,35 @@
     "metacritic": 0
   },
   {
+    "name": "Goals",
+    "pageTitle": "GOALS",
+    "id": "Goals",
+    "urlPath": "goals",
+    "genre": "Sports, Football",
+    "developer": "Goals AB",
+    "publisher": "Goals AB",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "June 4, 2026",
+    "hasShipped": true,
+    "metacritic": 53,
+    "pssr": false,
+    "rt": false,
+    "resolution": "Upscaled 4K",
+    "fps": "120fps",
+    "modes": [
+      {
+        "name": "Favor Quality",
+        "description": "Upscaled 4K at 60fps with improved graphical settings."
+      },
+      {
+        "name": "Favor Performance",
+        "description": "Upscaled 4K (lower internal resolution) at a basically locked 120fps."
+      }
+    ],
+    "extraInfo": "While performance mode has some graphical effects either disabled or simplified, any differences are virtually indistinguishable during gameplay. As both modes also lock to their framerate target 99% of the time, 120fps is the right choice (unless you can't stand very slight reductions in areas like resolution, which is still 4K-like). Finally, base PS5 also has the same modes with the same framerate performance, but look slightly blurrier."
+  },
+  {
     "name": "Gospodar's Tales",
     "id": "Gospodar's Tales",
     "genre": "Horror, Puzzle",

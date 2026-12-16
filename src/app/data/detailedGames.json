@@ -2513,35 +2513,6 @@
     "extraInfo2": "PSSR1 also trades blows in IQ - some assets are a little noisier (fixed with PSSR2), but others are more stable/have less ghosting. PSSR1 also beats base PS5's FSR3/QSSR upscaling (both perform similarly, but QSSR has slightly sharper/more stable sub-pixel elements in mid to long distance). With VRR, Pro averages slightly higher framerates than the equivalent mode on base PS5 (71fps vs 64fps avg in performance mode etc). However, uncapping the framerate results in the lower bounds of the mode's DRS being hit more often. Finally, cutscenes are 30fps regardless of mode/console."
   },
   {
-    "name": "Goals",
-    "pageTitle": "GOALS",
-    "id": "Goals",
-    "urlPath": "goals",
-    "genre": "Sports, Football",
-    "developer": "Goals AB",
-    "publisher": "Goals AB",
-    "psStudios": false,
-    "psvr2": false,
-    "release": "June 4, 2026",
-    "hasShipped": true,
-    "metacritic": 53,
-    "pssr": false,
-    "rt": false,
-    "resolution": "Upscaled 4K",
-    "fps": "120fps",
-    "modes": [
-      {
-        "name": "Favor Quality",
-        "description": "Upscaled 4K at 60fps with improved graphical settings."
-      },
-      {
-        "name": "Favor Performance",
-        "description": "Upscaled 4K (lower internal resolution) at a basically locked 120fps."
-      }
-    ],
-    "extraInfo": "While performance mode has some graphical effects either disabled or simplified, any differences are virtually indistinguishable during gameplay. As both modes also lock to their framerate target 99% of the time, 120fps is the right choice (unless you can't stand very slight reductions in areas like resolution, which is still 4K-like). Finally, base PS5 also has the same modes with the same framerate performance, but look slightly blurrier."
-  },
-  {
     "name": "God Of War Laufey",
     "pageTitle": "God of War Laufey",
     "id": "GoW Laufey",
