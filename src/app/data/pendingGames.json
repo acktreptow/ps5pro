@@ -1014,6 +1014,18 @@
     "metacritic": 65
   },
   {
+    "name": "Gen Atlas",
+    "id": "Gen Atlas",
+    "genre": "Action-Adventure",
+    "developer": "GenDesign",
+    "publisher": "Epic Games",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "TBD",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "Genigods: Nezha",
     "id": "Genigods",
     "genre": "Action RPG",
