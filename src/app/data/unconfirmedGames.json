@@ -312,18 +312,6 @@
     "metacritic": 80
   },
   {
-    "name": "Guild Wars 3",
-    "id": "GW3",
-    "genre": "MMO, Action RPG",
-    "developer": "ArenaNet",
-    "publisher": "ArenaNet",
-    "psStudios": false,
-    "psvr2": false,
-    "release": "After 2027",
-    "hasShipped": false,
-    "metacritic": 0
-  },
-  {
     "name": "Gundam Rogue Orbit",
     "id": "Gundam",
     "genre": "Mech Action",
