@@ -660,18 +660,6 @@
     "metacritic": 72
   },
   {
-    "name": "Romeo Is A Dead Man",
-    "id": "RIADM",
-    "genre": "Action-Adventure",
-    "developer": "Grasshopper",
-    "publisher": "Grasshopper",
-    "psStudios": false,
-    "psvr2": false,
-    "release": "February 11, 2026",
-    "hasShipped": true,
-    "metacritic": 72
-  },
-  {
     "name": "Sea Of Thieves",
     "id": "SoT",
     "genre": "Action-Adventure, Pirates",
