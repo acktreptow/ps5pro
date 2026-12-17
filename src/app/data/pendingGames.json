@@ -2249,6 +2249,24 @@
     "metacritic": 70
   },
   {
+    "name": "Resist",
+    "id": "Resist",
+    "urlPath": "resist",
+    "genre": "VR Action-Adventure",
+    "developer": "The Binary Mill",
+    "publisher": "The Binary Mill",
+    "psStudios": false,
+    "psvr2": true,
+    "release": "April 10, 2025",
+    "hasShipped": true,
+    "metacritic": 0,
+    "pssr": false,
+    "rt": false,
+    "resolution": "2000 x 2040 per eye (likely)",
+    "fps": "120fps",
+    "extraInfo": "There is only one difference between Pro and base PS5. Pro runs at 120 Hz whereas base PS5 runs at 90 Hz."
+  },
+  {
     "name": "Retrieval",
     "id": "Retrieval",
     "urlPath": "retrieval",
