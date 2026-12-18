@@ -280,6 +280,18 @@
     "metacritic": 0
   },
   {
+    "name": "BioEden",
+    "id": "BioEden",
+    "genre": "Simulation, Building",
+    "developer": "Broken Arms Games",
+    "publisher": "Focus Entertainment",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "September 3, 2026",
+    "hasShipped": true,
+    "metacritic": 73
+  },
+  {
     "name": "Bioshock",
     "id": "Bioshock Remake",
     "genre": "First-Person Shooter",
