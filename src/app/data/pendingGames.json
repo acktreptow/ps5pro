@@ -2019,6 +2019,18 @@
     "metacritic": 0
   },
   {
+    "name": "Payday 3",
+    "id": "P3",
+    "genre": "Co-Op Heist FPS",
+    "developer": "Starbreeze Entertainment",
+    "publisher": "Starbreeze Entertainment",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "September 21, 2023",
+    "hasShipped": true,
+    "metacritic": 61
+  },
+  {
     "name": "Penguin Lifter",
     "id": "Penguin Lifter",
     "genre": "Survival, Exploration",
