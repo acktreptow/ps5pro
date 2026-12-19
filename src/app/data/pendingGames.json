@@ -2921,6 +2921,18 @@
     "metacritic": 75
   },
   {
+    "name": "Tropico 7",
+    "id": "T7",
+    "genre": "Simulation, Strategy",
+    "developer": "Gaming Minds Studios",
+    "publisher": "Kalypso Media",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "January 28, 2027",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "Truck Driver: TAD",
     "pageTitle": "Truck Driver: The American Dream",
     "id": "TD: TAD",
