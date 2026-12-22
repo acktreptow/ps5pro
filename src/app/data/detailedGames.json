@@ -6862,10 +6862,10 @@
     "pssr": true,
     "rt": true,
     "rtTypes": "Unreal Engine 5 Lumen global illumination and reflections",
-    "resolution": "Upscaled 4K PSSR2 (likely)",
-    "fps": "60fps (likely)",
+    "resolution": "Upscaled 4K PSSR2",
+    "fps": "30fps",
     "disclaimer": "Technical details comes Sony's advertising on the PlayStation website and will be updated once further information is known.",
-    "extraInfo": "PlayStation has confirmed via their site (not the PSN object, the actual website) that Pro's enhancements will come in the form of PSSR2 upscaling, increased post-processing fidelity, and advanced RT lighting effects and reflections. These are much more significant enhancements than the 2024 remake of the original received. Despite also being on Unreal Engine 5, the remake didn't utilize Lumen RT, didn't use PSSR1 (which likely would have been good as it would've upscaled from a high internal res), and didn't even launch with a 60fps mode."
+    "extraInfo": "PlayStation confirmed on their site (not the PSN object, the actual website) that both Pro and base PS5 will only run at 30fps. Instead, Pro's enhancements will come via PSSR2 upscaling, increased post-processing fidelity, and advanced RT lighting effects and reflections. Fortunately, these are still much more significant enhancements than the 2024 remake of the original received. Despite also being on Unreal Engine 5, the remake didn't utilize Lumen RT and didn't use PSSR1, which likely would have been good as it would've upscaled from a high internal res. UD1 also only got a 60fps mode in a later patch, so hopefully this can also happen for UD2 (at least on Pro)."
   },
   {
     "name": "Valheim",
