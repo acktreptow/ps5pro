@@ -5856,9 +5856,10 @@
     "pssr": false,
     "rt": true,
     "rtTypes": "Unreal Engine 5 hardware-based Lumen diffuse global illumination.",
-    "resolution": "1728p to 4K TSR",
+    "resolution": "1728p to 4K PSSR2",
     "fps": "60fps",
-    "extraInfo": "Both Pro and base PS5 run at a locked 60fps, use the superior/more accurate hardware version of Lumen GI, and upscale to 4K via TSR. In fact, the only difference seems to be internal res, where Pro's 1728p is a substantial jump over base PS5's 1296p. This leads to a noticeably sharper and cleaner image on Pro, especially in motion, as internal res plays a large factor on IQ when TSR is used to upscale. However, even with a high 1728p internal res, typical UE5 boiling/noise can still be seen when looking far down the track. Though overall, it's still much better than most Pro UE5 games that use TSR."
+    "disclaimer": "While initial DF coverage stated that Pro used TSR to upscale to 4K, subsequent analysis by them now states that Pro has upscaled via PSSR2 all along. This can be seen in the Galactic Racer section of their 'Digital Foundry's Best Game Graphics of 2026 - PC/PS5/Xbox/Switch 2' video. Furthermore, this makes more sense as Fuse Games told DF at a preview event (only a few months before launch) that Pro used PSSR2.",
+    "extraInfo": "Both Pro and base PS5 run at a locked 60fps and use the superior/more accurate hardware version of Lumen GI. However, Pro's uses PSSR2 to upscale to 4K from a very high 1728p internal res, whereas base PS5 is only 1296p that's upscaled via TSR. These enhancements result in a sharper, cleaner, and more stable image on Pro, especially in motion and in the third-person walking sections between races. Fortunately, base PS5's IQ is still very good, especially compared to other UE5 titles. It's just that Pro's IQ is top tier, with only some noticable typical UE5 boiling/noise on rare occasion when looking far into the distance on certain tracks."
   },
   {
     "name": "Starfield",
