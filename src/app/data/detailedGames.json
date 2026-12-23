@@ -1362,11 +1362,11 @@
     "release": "March 16, 2024",
     "hasShipped": true,
     "metacritic": 0,
-    "pssr": false,
+    "pssr": true,
     "rt": false,
     "resolution": "8K textures with dynamic foveated rendering for the rest of the image",
     "fps": "60fps to 120fps reprojection",
-    "extraInfo": "Pro has increased distance for maximum LOD quality of the landscape and anything the player has built on it. Pro also has higher LOD quality for trees so changes are less noticeable from a distance."
+    "extraInfo": "Pro has increased distance for maximum LOD quality of the landscape and anything the player has built on it. Pro also has higher LOD quality for trees so changes are less noticeable from a distance. Finally, Pro now uses PSSR2 as of Dec 2026 to resolve a sharper, more stable image."
   },
   {
     "name": "Days Gone",
