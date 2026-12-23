@@ -2694,8 +2694,8 @@
     "metacritic": 81,
     "pssr": true,
     "rt": true,
-    "rtTypes": "Unreal Engine 5 hardware-based Lumen global illumination, reflections (glossy and rough surfaces) and MegaLights for interior/local lights.",
-    "resolution": "4K PSSR2",
+    "rtTypes": "Unreal Engine 5 hardware-based Lumen global illumination, reflections (glossy and rough surfaces), and MegaLights for interior/local lights.",
+    "resolution": "1728p+ to 4K PSSR2",
     "fps": "60fps",
     "modes": [
       {
