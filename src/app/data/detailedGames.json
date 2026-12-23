@@ -1088,6 +1088,27 @@
     "extraInfo": "Quality mode has a noticeably sharper image with less shimmer/breakup in hair. Performance mode can dip below 60fps, but stays well within the VRR window and only lasts a couple seconds. Base PS5 also has DRS and its internal resolution can go as low as 720p (performance) and 900p (quality), leading to far more shimmer/breakup. Real-time cutscenes are an uneven 30fps regardless of mode or hardware (even PC) and the early FMV cutscenes have visible macroblocking."
   },
   {
+    "name": "Clutch",
+    "pageTitle": "CLUTCH",
+    "id": "Clutch",
+    "urlPath": "clutch",
+    "genre": "Driving, Action",
+    "developer": "Maverick Games",
+    "publisher": "Focus Entertainment",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "March 8, 2027",
+    "hasShipped": false,
+    "metacritic": 0,
+    "pssr": true,
+    "rt": true,
+    "rtTypes": "Unreal Engine 5 Lumen software-based global illumination and reflections",
+    "resolution": "Upscaled 4K PSSR2",
+    "fps": "60fps",
+    "disclaimer": "All tech info comes from Maverick Games via a Digital Foundry preview and is therefore subject to change. However, as the interview was conducted only a few months prior to Clutch's launch, it's unlikely that there will be any meaningful changes - we'll just get more granular info such as internal res, framerate stability, etc.",
+    "extraInfo": "Both Pro and base PS5 are targeting 60fps with UE5's software Lumen GI/reflections, Nanite, and Virtual Shadow Maps. Instead, Pro's enhancements will come in the form of a higher internal res and PSSR2 upscaling, which should resolve a sharper, cleaner, and more stable overall image. These IQ upgrades should be particularly noticable in motion as well as the non-driving third-person sections. Finally, cutscenes are capped at 30fps."
+  },
+  {
     "name": "Code Violet",
     "id": "Code Violet",
     "urlPath": "code-violet",
