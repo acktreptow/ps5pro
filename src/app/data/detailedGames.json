@@ -13,7 +13,7 @@
     "metacritic": 87,
     "pssr": true,
     "rt": true,
-    "rtTypes": "Software-based ray traced global illumination",
+    "rtTypes": "Software-based ray traced diffuse global illumination",
     "resolution": "1440p to 4K PSSR2",
     "fps": "60fps",
     "extraInfo": "Pro's 1 mode runs at a basically locked 60fps, with improved reflections over base PS5's locked 30fps quality mode. Both modes have the same 900p-1440p DRS, with Pro regularly around 1080p compared to 1152p on base PS5 quality mode. Despite a lower average internal res though, Pro's PSSR2 upscale to 4K resolves a sharper, cleaner (especially fine detail), and more stable image (especially in motion) compared to base PS5's FSR3, which exhibits artifacting and edge breakup.",
