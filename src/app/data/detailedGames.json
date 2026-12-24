@@ -4594,17 +4594,16 @@
     "fps": "120fps",
     "modes": [
       {
-        "name": "quality",
-        "description": "1662p NIS or PSSR 'quality' to 4K with DRS, at a locked 60fps."
+        "name": "quality (60fps)",
+        "description": "DR: Off, PSSR 'Quality', Lighting: Shadows + GI, Refresh Rate: 60 Hz (or 120 Hz to hover in mid 60s). Everything else as default."
       },
       {
-        "name": "performance",
-        "description": "1440p NIS or PSSR 'balanced' to 4K without DRS, at a relatively stable 120fps. "
+        "name": "performance (120fps)",
+        "description": "DR: On, NIS at 50%, Lighting: Shadows only, Refresh Rate: 120 Hz. Everything else as default."
       }
     ],
-    "disclaimer": "PoE2's early access (1.0 is Dec 2026) uses PSSR1 natively, so this page still displays PSSR1 metrics. However, as of September 26, the 'Enhance PSSR Image Quality' toggle (which forces PSSR2 upscaling) is activated by default. PSSR2 was made the default because it resolves a sharper, more stable image and removes PSSR1's film grain-like noise. If you experience image quality issues though, deactivate the toggle in PS5 system settings to see if PSSR1 produces better results.",
-    "extraInfo": "With 4 upscalers that each have multiple quality options within them, a sharpness slider, different lighting toggles, multiple refresh rate options (including 30/40fps), and even experimental options like dynamic culling, PoE2 easily has the most configurations of a PS5 Pro game. Instead of listing 50+ modes, the 2 above represent what the general PoE2 community recommend depending on your framerate target. Performance mode can dip in heavy fights, but should stay above 60fps most of the time.",
-    "extraInfo2": "NIS is sharper and more performant that PSSR, but less stable in motion and can look too sharp. Though PSSR's softness results in a loss of texture detail. If you want to maximize frames, ensure lighting is set to just 'shadows' instead of 'shadows + GI'. Dynamic culling is also not recommended as it can cause severe graphical issues."
+    "extraInfo": "With 4 upscalers that each have multiple quality options within them, a sharpness slider, different lighting toggles, multiple refresh rate options (including 30/40fps), plus other graphics options, PoE2 easily has the most configurations of a PS5 Pro game. Instead of listing 50+ modes, the 2 above represent how to render some of the best image quality depending on your framerate target. Both modes should hit their target framerate the vast majority of the time (at least in early sections).",
+    "extraInfo2": "Both NIS and PSSR are good upscalers, but you might subjectively prefer one over the other (you might prefer NIS's sharpness or PSSR's better image stability, etc). This is why NIS was chosen for 120fps to get as sharp an image as possible with a low internal res, but PSSR was chosen for overall best IQ. Even with these tradeoffs, though, they both provide better IQ than a bilinear upscale or FSR."
   },
   {
     "name": "Pathfinder: WOTR",
