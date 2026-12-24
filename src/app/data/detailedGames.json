@@ -5956,6 +5956,25 @@
     "extraInfo": "The legacy modes from base PS5 are still present, but like Pro Max mode, they use TAA. The 80fps Pro mode is the only one that uses PSSR. The PSSR implementation is far better than TAA at de-noising/sharpening/stabilizing/de-shimmering the image. So even with a lower base resolution (1800p), Pro mode looks better than the native 4K TAA in Pro Max, let alone the legacy modes that max out at 60fps. With the best image quality and highest framerate, Pro mode makes all the others redundant."
   },
   {
+    "name": "Stranger Than Heaven",
+    "id": "STH",
+    "urlPath": "stranger-than-heaven",
+    "genre": "Action RPG",
+    "developer": "Ryu Ga Gotoku Studio",
+    "publisher": "Sega",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "January 15, 2027",
+    "hasShipped": false,
+    "metacritic": 0,
+    "pssr": false,
+    "rt": false,
+    "resolution": "Upscaled 4K (likely)",
+    "fps": "60fps",
+    "disclaimer": "All tech info is derived from the Prologue demo and is therefore subject to change for launch.",
+    "extraInfo": "Both Pro and base PS5 have 1 mode that targets 60fps. However, while Pro maintains a basically locked 60fps, base PS5 can suffer prolonged 1-6fps dips when certain smoke/haze effects are onscreen. Though, base PS5 still maintains 60fps a majority of the time. Unfortunately, both consoles suffer from poor image quality. For example, there's noticable edge aliasing, breakup in fine detail like hair, and a poor film grain effect that can't be toggled off. If there is any increased resolution on Pro, it certainly isn't enough to offset these IQ issues."
+  },
+  {
     "name": "Stunt Paradise",
     "id": "SP",
     "urlPath": "stunt-paradise",

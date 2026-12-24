@@ -144,18 +144,6 @@
     "metacritic": 0
   },
   {
-    "name": "Stranger Than Heaven",
-    "id": "STH",
-    "genre": "Action RPG",
-    "developer": "Ryu Ga Gotoku Studio",
-    "publisher": "Sega",
-    "psStudios": false,
-    "psvr2": false,
-    "release": "January 15, 2027",
-    "hasShipped": false,
-    "metacritic": 0
-  },
-  {
     "name": "The Simpsons: Hit & Run",
     "id": "Simpsons: Hit & Run",
     "genre": "Action-Adventure, Driving",
