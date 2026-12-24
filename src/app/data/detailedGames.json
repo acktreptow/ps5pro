@@ -583,6 +583,36 @@
     "extraInfo": "While both consoles have DRS, Pro can reach native 4K with a locked 60fps, whereas base PS5 renders a maximum of 1800p with a less stable 60fps. Both consoles can dip to 1440p, and neither hit their top resolution most of the time. All versions are also poorly aliased (even PC), so resolution differences are less noticeable compared to other games because there's so much shimmer/jaggies regardless. Low-resolution surfaces and very poor SSR (equivalent to PC low settings) then further exacerbate the shimmer. Finally, the exaggerated AO, including the RT,  overly silhouettes the image (especially characters) on all consoles and can't be turned off."
   },
   {
+    "name": "Attack On Titan 3",
+    "pageTitle": "A.O.T. 3",
+    "id": "A.O.T. 3",
+    "urlPath": "attack-on-titan-3",
+    "genre": "Action",
+    "developer": "Koei Tecmo Games",
+    "publisher": "Koei Tecmo Games",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "December 10, 2026",
+    "hasShipped": true,
+    "metacritic": 69,
+    "pssr": false,
+    "rt": false,
+    "resolution": "Upscaled 4K",
+    "fps": "60fps",
+    "modes": [
+      {
+        "name": "prioritize graphics",
+        "description": "Upscaled 4K (higher internal res than FPS mode) at a stable 30fps. Slightly higher graphical settings like reflections."
+      },
+      {
+        "name": "prioritize framerate",
+        "description": "Upscaled 4K at a stable 60fps."
+      }
+    ],
+    "disclaimer": "All tech info is derived from testing A.O.T. 3's demo.",
+    "extraInfo": "Pro's framerate mode looks much softer than its graphics mode, which is very-4K like. Fortunately, both modes are able to basically lock to their target framerate (at least in the early sections). Base PS5 has the same 2 modes, but are significant downgrades compared to to the equivalent mode on Pro. For example, both base PS5 modes can suffer short-lived, but consistent 1-5fps dips during combat. Base PS5's graphics mode also looks as soft as Pro's framerate mode and has significantly noisier/more unstable reflections. Base PS5 framerate mode then softens the IQ even further."
+  },
+  {
     "name": "Avatar: Pandora Frontiers",
     "pageTitle": "Avatar: Frontiers of Pandora",
     "id": "Avatar: FoP",
