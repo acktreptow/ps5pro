@@ -72,18 +72,6 @@
     "metacritic": 50
   },
   {
-    "name": "Exodus",
-    "id": "Exodus",
-    "genre": "Sci-Fi, Action RPG",
-    "developer": "Archetype",
-    "publisher": "Wizards Of The Coast",
-    "psStudios": false,
-    "psvr2": false,
-    "release": "April 7, 2027",
-    "hasShipped": false,
-    "metacritic": 0
-  },
-  {
     "name": "Injustice 3",
     "id": "Injustice 3",
     "genre": "2D Fighter",
