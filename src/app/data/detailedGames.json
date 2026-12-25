@@ -4616,15 +4616,15 @@
     "modes": [
       {
         "name": "quality (60fps)",
-        "description": "DR: Off, PSSR 'Quality', Lighting: Shadows + GI, Refresh Rate: 60 Hz (or 120 Hz to hover in mid 60s). Everything else as default."
+        "description": "DR: Off, PSSR2 'Quality', Lighting: Shadows + GI, Refresh Rate: 60 Hz (or 120 Hz to hover in mid 60s). Everything else as default."
       },
       {
         "name": "performance (120fps)",
         "description": "DR: On, NIS at 50%, Lighting: Shadows only, Refresh Rate: 120 Hz. Everything else as default."
       }
     ],
-    "extraInfo": "With 4 upscalers that each have multiple quality options within them, a sharpness slider, different lighting toggles, multiple refresh rate options (including 30/40fps), plus other graphics options, PoE2 easily has the most configurations of any PS5 Pro game. Instead of listing 50+ modes, the 2 above represent how to render some of the best image quality depending on your framerate target. Both modes should hit their target framerate the vast majority of the time (at least in early sections).",
-    "extraInfo2": "Both NIS and PSSR are good upscalers, but you might subjectively prefer one over the other (you might prefer NIS's sharpness or PSSR's better image stability, etc). However, this is why NIS was chosen for 120fps to get as sharp an image as possible with a low internal res, but PSSR was chosen for overall best IQ. Even with these tradeoffs, though, they both provide better IQ than a bilinear upscale or FSR. Base PS5 should only use NIS in order to get a decently sharp image at 60+fps. If you're content with an incredibly soft image in order to stick as close to 120fps as possible, go with the bilinear upscale."
+    "extraInfo": "With 4 upscalers that each have multiple quality options within them, a sharpness slider, different lighting toggles, multiple refresh rate options (including 30/40fps), plus other graphics options, PoE2 easily has the most configurations of any PS5 Pro game. Instead of listing 50+ modes, the 2 above represent how to render some of the best image quality depending on your framerate target. Both modes should maintain the target framerate (at least in early sections).",
+    "extraInfo2": "Both NIS and PSSR2 are good upscalers, but you might subjectively prefer one over the other (you might prefer NIS's sharpness or PSSR2's better image stability, etc). However, this is why NIS was chosen for 120fps to get as sharp an image as possible with a low internal res, but PSSR2 was chosen for overall best IQ as it could maintain 60fps. Even with these tradeoffs, though, they both provide better IQ than a bilinear upscale or FSR. Base PS5 should only use NIS in order to get a decently sharp image at 60+fps. If you're content with an incredibly soft image in order to stick as close to 120fps as possible, go with the bilinear upscale."
   },
   {
     "name": "Pathfinder: WOTR",
