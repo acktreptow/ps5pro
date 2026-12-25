@@ -6681,9 +6681,9 @@
     "metacritic": 79,
     "pssr": false,
     "rt": false,
-    "resolution": "4K (likely)",
-    "fps": "120fps (likely)",
-    "extraInfo": "The Thief: TDP object on the PSN store mentions 'up to 4K 120FPS visuals'. As this the maximum resolution and framerate of PS5, this will be what Pro presumably achieves. Whereas base PS5 will lower the resolution and/or framerate performance in order for the 'up to' part of the sentence to make any sense. We'll hopefully get more clarity, including whether Pro will go further on the promised textures, models, and animations enhancements than base PS5, closer to launch."
+    "resolution": "4K",
+    "fps": "120fps",
+    "extraInfo": "Pro runs at 4K at a very stable 120fps (at least early on). There are antialiasing, bloom, and ambient occlusion toggles in the menu, but this shouldn't affect framerate stability to any noticable degree."
   },
   {
     "name": "Tides Of Annihilation",
