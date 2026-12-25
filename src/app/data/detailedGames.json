@@ -6020,10 +6020,10 @@
     "metacritic": 0,
     "pssr": false,
     "rt": false,
-    "resolution": "Upscaled 4K (likely)",
+    "resolution": "1440p to 4K (likely)",
     "fps": "60fps",
-    "disclaimer": "All tech info is derived from the Prologue demo and is therefore subject to change for launch.",
-    "extraInfo": "Both Pro and base PS5 have 1 mode that targets 60fps. However, while Pro maintains a basically locked 60fps, base PS5 can suffer prolonged 1-6fps dips when certain smoke/haze effects are onscreen. Though, base PS5 still maintains 60fps a majority of the time. Unfortunately, both consoles suffer from poor image quality. For example, there's noticable edge aliasing, breakup in fine detail like hair, and a poor film grain effect that can't be toggled off. If there is any increased resolution on Pro, it certainly isn't enough to offset these IQ issues."
+    "disclaimer": "All tech info is derived from the Prologue demo and is therefore subject to change for launch. Though, as the launch is imminent, it's highly unlikely that there will be any significant alterations.",
+    "extraInfo": "Both Pro and base PS5 have 1 mode that targets 60fps. However, while Pro maintains a basically locked 60fps, base PS5 can suffer prolonged 1-6fps dips when certain smoke/haze effects are onscreen (60fps is still maintained a majority of the time). Unfortunately, both consoles suffer from poor image quality. For example, there's noticable edge aliasing, breakup in fine detail like hair, and a poor film grain effect that can't be toggled off. While there is a slightly increased internal res on Pro (likely around 1440p), it certainly isn't enough to offset these IQ issues."
   },
   {
     "name": "Stunt Paradise",
