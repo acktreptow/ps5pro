@@ -1169,6 +1169,18 @@
     "metacritic": 75
   },
   {
+    "name": "Hell Let Loose: Vietnam",
+    "id": "HLLV",
+    "genre": "Tactical FPS",
+    "developer": "Expression Games",
+    "publisher": "Team17",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "August 13, 2026",
+    "hasShipped": true,
+    "metacritic": 72
+  },
+  {
     "name": "Hellblade 3: Senua",
     "pageTitle": "Senua",
     "id": "Hellblade 3",
