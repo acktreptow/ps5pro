@@ -2113,7 +2113,7 @@
     "resolution": "Upscaled 4K TSR (likely)",
     "fps": "30fps",
     "disclaimer": "All tech analysis is derived from Exodus's demo and is subject to change for its April launch.",
-    "extraInfo": "Pro runs at a very stable 30fps and uses TSR to upscale to 4K. Fortunately, the high internal res allows TSR to still upscale a very sharp 4K-like image, with minimal amount of typical UE5 breakup, noise, etc. Though, it's likely that PSSR2 would resolve even better IQ, especially in the more sub-pixel elements (like the effects around your arm) and edge handling (around character's faces, etc).",
+    "extraInfo": "Pro runs at a very stable 30fps (some short-lived 1-2fps dips) and uses TSR to upscale to 4K. Fortunately, the very high internal res allows TSR to still upscale a very sharp 4K-like image, with minimal amount of typical UE5 breakup, noise, etc. Though, it's likely that PSSR2 would resolve even better IQ, especially in the more sub-pixel elements (like the lighting effects around your arm and gun which has that typical UE5 temporal fuzz) and edge handling (around character's faces, etc).",
     "extraInfo2": "Base PS5 has a less stable 30fps, looks considerably softer, and has overall worse IQ due to more noticable shimmering, noise, breakup, etc. This is best seen when looking at Jun Aslan's hair in the pause menu."
   },
   {
