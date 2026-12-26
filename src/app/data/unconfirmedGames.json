@@ -624,6 +624,18 @@
     "metacritic": 80
   },
   {
+    "name": "Rev. Noir",
+    "id": "RN",
+    "genre": "JRPG",
+    "developer": "Konami",
+    "publisher": "Konami",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "2027",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "RoboCop: RC Collection",
     "id": "RoboCop: RC",
     "genre": "FPS",
