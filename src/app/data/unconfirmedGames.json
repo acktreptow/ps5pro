@@ -636,6 +636,18 @@
     "metacritic": 0
   },
   {
+    "name": "Rhapsody In Scarlet",
+    "id": "RIS",
+    "genre": "Action RPG",
+    "developer": "Konami",
+    "publisher": "Konami",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "TBD",
+    "hasShipped": false,
+    "metacritic": 0
+  },
+  {
     "name": "RoboCop: RC Collection",
     "id": "RoboCop: RC",
     "genre": "FPS",
