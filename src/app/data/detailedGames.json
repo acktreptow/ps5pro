@@ -190,6 +190,25 @@
     "extraInfo": "While both Pro and base PS5 target 60fps with dips, general stability has been somewhat improved with post-launch patches. Pro, however, renders at 4K compared to base PS5's 1440p. Fortunately for base PS5 players, A:FE2 is a UE4 title. This means that a lower resolution won't have as significant of an impact on image quality. If it were a UE5 title, the lowered resolution would've introduced a lot more instability and noise in Lumen reflections/GI, whereas the overall image for A:FE2 is actually quite clean regardless of console."
   },
   {
+    "name": "Alien Trilogy",
+    "id": "Alien Trilogy",
+    "urlPath": "alien-trilogy",
+    "genre": "FPS, Horror",
+    "developer": "Nightdive Studios",
+    "publisher": "Atari",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "2027",
+    "hasShipped": false,
+    "metacritic": 0,
+    "pssr": false,
+    "rt": false,
+    "resolution": "4K",
+    "fps": "120fps",
+    "disclaimer": "All tech info is based on Thief: The Dark Project. This Pro-enhanced remaster of the 1998 PC-only release is Nightdive's most recent project, so it provides a good baseline of expectations for resolution, framerate, etc. Additionally, other non-Pro-enhanced Nightdive remasters like SiN: Reloaded support up to 4K/120fps, and Alien Trilogy is a console-era corridor shooter from 1996, 2 years before the more open Thief. All this makes 4K/120fps a solid benchmark until closer to launch.",
+    "extraInfo": "'Pro runs at 4K at a very stable 120fps (at least early on). There are antialiasing, bloom, and ambient occlusion toggles in the menu, but this shouldn't affect framerate stability to any noticable degree'."
+  },
+  {
     "name": "Anger Foot",
     "id": "Anger Foot",
     "urlPath": "anger-foot",
