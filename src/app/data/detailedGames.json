@@ -3197,6 +3197,26 @@
     "extraInfo": "While performance mode's internal res is lower, it still looks very 4K-like due to PSSR2, even in troublesome areas like foliage and hair. Base PS5 has the same 2 modes with similar framerate performance, but Pro enhances environmental detail, lighting, outfit materials, and long-distance rendering. Pro's PSSR2 also resolves a sharper, cleaner and more stable image. These PSSR2 upgrades are particularly noticeable in large areas and combat, although both base PS5 modes still have good IQ."
   },
   {
+    "name": "Injustice 3",
+    "id": "Injustice 3",
+    "urlPath": "injustice-3",
+    "genre": "2D Fighter",
+    "developer": "NetherRealm Studios",
+    "publisher": "Warner Bros. Games",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "April 27, 2027",
+    "hasShipped": false,
+    "metacritic": 0,
+    "pssr": false,
+    "rt": true,
+    "rtTypes": "Ray traced reflections",
+    "resolution": "4K",
+    "fps": "60fps",
+    "disclaimer": "All tech info is derived from Mortal Kombat 1, which provides an excellent baseline of expectations until NetherRealm discuss Pro enhancements, or when I3 is tested once it ships. For now though, MK1 provides a solid benchmark because it's also a Pro-enhanced 2D Fighter from NetherRealm. MK1 shipped just over a year before Pro though, so there's a good chance I3's Pro enhancements go beyond a slight res increase and RT reflections as its development always had Pro in mind.",
+    "extraInfo": "'The biggest difference between Pro and base PS5 is how reflections are rendered. Pro uses RT, whereas base PS5 uses less accurate screen space reflections. Pro still has dynamic resolution scaling, but only dips as low as 1800p. Pro also renders at native 4K more often than base PS5. Finally, both consoles run at a basically locked 60fps outside of cutscenes, which are capped at 30fps.'"
+  },
+  {
     "name": "Into Black",
     "id": "Into Black",
     "urlPath": "into-black",
