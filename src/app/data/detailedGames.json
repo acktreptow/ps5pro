@@ -152,6 +152,25 @@
     "extraInfo2": "PSSR as well as RT reflections, ambient occlusion and shadows were experimented with for Pro, but were ultimately not implemented due to time constraints."
   },
   {
+    "name": "Alien Trilogy",
+    "id": "Alien Trilogy",
+    "urlPath": "alien-trilogy",
+    "genre": "FPS, Horror",
+    "developer": "Nightdive Studios",
+    "publisher": "Atari",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "2027",
+    "hasShipped": false,
+    "metacritic": 0,
+    "pssr": false,
+    "rt": false,
+    "resolution": "4K",
+    "fps": "120fps",
+    "disclaimer": "All tech info is based on Thief: The Dark Project. This Pro-enhanced remaster of the 1998 PC-only release is Nightdive's most recent project, so it provides a good baseline of expectations for resolution, framerate, etc. Additionally, other non-Pro-enhanced Nightdive remasters like SiN: Reloaded support up to 4K/120fps, and Alien Trilogy is a console-era corridor shooter from 1996, 2 years before the more open Thief. All this makes 4K/120fps a solid benchmark until closer to launch.",
+    "extraInfo": "'Pro runs at 4K at a very stable 120fps (at least early on). There are antialiasing, bloom, and ambient occlusion toggles in the menu, but this shouldn't affect framerate stability to any noticable degree'."
+  },
+  {
     "name": "Alien: Rogue Incursion",
     "pageTitle": "Alien: Rogue Incursion Evolved Edition",
     "id": "A: RI",
@@ -188,25 +207,6 @@
     "resolution": "4K",
     "fps": "60fps",
     "extraInfo": "While both Pro and base PS5 target 60fps with dips, general stability has been somewhat improved with post-launch patches. Pro, however, renders at 4K compared to base PS5's 1440p. Fortunately for base PS5 players, A:FE2 is a UE4 title. This means that a lower resolution won't have as significant of an impact on image quality. If it were a UE5 title, the lowered resolution would've introduced a lot more instability and noise in Lumen reflections/GI, whereas the overall image for A:FE2 is actually quite clean regardless of console."
-  },
-  {
-    "name": "Alien Trilogy",
-    "id": "Alien Trilogy",
-    "urlPath": "alien-trilogy",
-    "genre": "FPS, Horror",
-    "developer": "Nightdive Studios",
-    "publisher": "Atari",
-    "psStudios": false,
-    "psvr2": false,
-    "release": "2027",
-    "hasShipped": false,
-    "metacritic": 0,
-    "pssr": false,
-    "rt": false,
-    "resolution": "4K",
-    "fps": "120fps",
-    "disclaimer": "All tech info is based on Thief: The Dark Project. This Pro-enhanced remaster of the 1998 PC-only release is Nightdive's most recent project, so it provides a good baseline of expectations for resolution, framerate, etc. Additionally, other non-Pro-enhanced Nightdive remasters like SiN: Reloaded support up to 4K/120fps, and Alien Trilogy is a console-era corridor shooter from 1996, 2 years before the more open Thief. All this makes 4K/120fps a solid benchmark until closer to launch.",
-    "extraInfo": "'Pro runs at 4K at a very stable 120fps (at least early on). There are antialiasing, bloom, and ambient occlusion toggles in the menu, but this shouldn't affect framerate stability to any noticable degree'."
   },
   {
     "name": "Anger Foot",
@@ -790,6 +790,24 @@
     "disclaimer": "BF6 uses PSSR1 natively, so this page still displays PSSR1 metrics. However, as of September 26, the 'Enhance PSSR Image Quality' toggle (which forces PSSR2 upscaling) is activated by default. PSSR2 was made the default because it resolves a sharper, more stable image and removes PSSR1's film grain-like noise. Digital Foundry also reviewed BF6 with PSSR2 and confirmed these improvements (especially in foliage), so PSSR2 is recommended.",
     "extraInfo": "Base PS5 balanced mode has similar DRS/framerate to Pro. However, it uses Pro performance mode's inferior GTAO compared to Pro's SSGI, resulting in less realistic lighting/occlusion. Base PS5 performance mode uses GTAO, has lower DRS (1080p-1224p), and runs at a lower 80-95fps compared to Pro performance mode. Base PS5 also uses FSR to upscale, however, Pro's PSSR1 resolves a sharper 4K-like image with more detail outside of foliage, which can look softer (fixed with PSSR2).",
     "extraInfo2": "While both Pro and base PS5 performance modes have worse visual settings, cutbacks are worse on base PS5. Menus are 30fps and cutscenes are capped at 60fps in all modes. In REDSEC, the DRS and performance mode framerate on both consoles are slightly lower than previously stated due to the increased BR scale."
+  },
+  {
+    "name": "BeamNG.drive",
+    "id": "BeamNG",
+    "urlPath": "beamng-drive",
+    "genre": "Driving, Simulation",
+    "developer": "BeamNG",
+    "publisher": "BeamNG",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "October 19, 2026",
+    "hasShipped": true,
+    "metacritic": 50,
+    "pssr": true,
+    "rt": false,
+    "resolution": "1085p to 1620p PSSR2",
+    "fps": "60fps",
+    "extraInfo": "Pro is 1085p to 1620p PSSR2, whereas base PS5 is 945p to 1260p FSR3. Between the slighter higher internal res, higher output res, and much superior upscaler, Pro renders a sharper, cleaner, and more stable image. This is especially noticable in motion, license plates, sub-pixel elements like railings, foliage, etc. Additionally, while both consoles target 60fps, Pro is more stable, though both stay well within VRR range in even the most intense scenarios (1-7fps dips). There's also little to no difference between consoles regarding graphics settings (e.g. both use cube maps for car reflections)."
   },
   {
     "name": "Beast Of Reincarnation",
