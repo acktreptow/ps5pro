@@ -96,18 +96,6 @@
     "metacritic": 0
   },
   {
-    "name": "Vindictus: Defying Fate",
-    "id": "Vindictus",
-    "genre": "Action RPG",
-    "developer": "Nexon",
-    "publisher": "Nexon",
-    "psStudios": false,
-    "psvr2": false,
-    "release": "2027",
-    "hasShipped": false,
-    "metacritic": 0
-  },
-  {
     "name": "Warrants: Ready Or Not",
     "id": "Warrants",
     "genre": "Tactical FPS",

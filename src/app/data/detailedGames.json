@@ -7101,6 +7101,39 @@
     "extraInfo2": "Base PS5 has the same 2 modes that target the same framerate, but exacerbate the IQ issues slightly more than the equivalent mode on Pro. This is much less of an upgrade than many other 2026 Pro UE5 titles, especially ones that utilize PSSR2 such as Silent Hill: Townfall. Its 60fps is also slightly less stable early on."
   },
   {
+    "name": "Vindictus: Defying Fate",
+    "id": "Vindictus",
+    "urlPath": "vindictus-defying-fate",
+    "genre": "Action RPG",
+    "developer": "Nexon",
+    "publisher": "Nexon",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "2027",
+    "hasShipped": false,
+    "metacritic": 0,
+    "pssr": false,
+    "rt": false,
+    "resolution": "Upscaled 4K TSR and/or PSSR2 (likely)",
+    "fps": "60fps",
+    "modes": [
+      {
+        "name": "quality",
+        "description": "Guarantees 30fps."
+      },
+      {
+        "name": "balanced",
+        "description": "Can go past 40fps. Base PS5 version currently guarantees 45-50fps. Devs claim it provides 'the best gameplay experience'."
+      },
+      {
+        "name": "performance",
+        "description": "Guarantees 60fps."
+      }
+    ],
+    "disclaimer": "All confirmed tech info comes from various developer interviews. Additionally, while Vindictus is indeed a UE5 title, the use of Lumen or TSR upscaling hasn't been confirmed yet. More tech analysis will be provided as more becomes known.",
+    "extraInfo": "Pro will have 'even more amazing graphics, but it won't look like a completely different game'."
+  },
+  {
     "name": "Void Breaker",
     "pageTitle": "VOID/BREAKER",
     "id": "VB",
