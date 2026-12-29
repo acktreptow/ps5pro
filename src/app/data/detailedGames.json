@@ -6724,6 +6724,27 @@
     "extraInfo2": "Pro also has these 2 modes, but significantly increases the framerate to 60fps with RT and usually around 90fps in performance mode. Pro also uses superior PSSR2 upscaling, which resolves a sharper, cleaner, and more stable image than the equivalent mode on base PS5 (even when base PS5 has a higher internal res). This is especially seen in motion, in sub-pixel elements like Geralt's hair and chainmail, and around RTGI. Unfortunately, there's no new RT features like reflections/shadows, even though they were in the 2022 PC re-release."
   },
   {
+    "name": "The Witcher 4",
+    "id": "Witcher 4",
+    "urlPath": "the-witcher-4",
+    "genre": "Action RPG",
+    "developer": "CD Projekt Red",
+    "publisher": "CD Projekt",
+    "psStudios": false,
+    "psvr2": false,
+    "release": "2028",
+    "hasShipped": false,
+    "metacritic": 0,
+    "pssr": false,
+    "rt": true,
+    "rtTypes": "Unreal Engine 5 hardware-based Lumen global illumination and reflections.",
+    "resolution": "Upscaled 4K TSR and/or PSSR2",
+    "fps": "60+fps",
+    "disclaimer": "All tech info is primarily taken from the initial 2025 Unreal Engine 5 tech demo, which was running at 60fps with Hardware Lumen, Nanite, and Virtual Shadow Maps on base PS5 (upscaled via TSR). However, given the nature of the game, a lot of other interesting speculation can still be done (discussed below).",
+    "extraInfo": "Despite The Witcher 3 receiving a full next-gen update with Pro enhancements in late 2026, when it comes to using TW3 as a baseline of expectations for The Witcher 4's potential Pro enhancements, unfortunately, little can be taken away. This is because TW3 (and CyberPunk 2077) used CD Projekt Red's in-house REDengine, whereas TW4 has moved to Epic's Unreal Engine 5. TW3 was also originally a base PS4 era title (1080p/30fps standard with no RT), whereas TW4 will likely launch with a PS6 version in 2028. There's therefore too many vast differences to use TW3 as a starting point.",
+    "extraInfo2": "TW4's launch window is also an interesting timeframe. While TW4 was already confirmed as Pro Enhanced in 2026, there's a good chance it also launches day 1 on PS6 in 2028, which gets the brunt of dev resources. This played out often on PS5, where cross-gen titles got excellent PS4/PS5 versions, but failed to meaningfully utilize PS4 Pro (and Xbox One X). Will CD Projekt Red focus on a Pro version that finds itself in no man's land in 2028? Base PS5 will be there for the more casual masses; the superior PS6 version (likely with frame gen/ray regen, potentially path tracing, etc) will be there for the tech-savvy console gamer who wants the best out of UE5."
+  },
+  {
     "name": "Thief: The Dark Project",
     "pageTitle": "Thief: The Dark Project Remastered",
     "id": "Thief",
