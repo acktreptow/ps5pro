@@ -2727,14 +2727,14 @@
     "release": "February 1, 2024",
     "hasShipped": true,
     "metacritic": 80,
-    "pssr": false,
+    "pssr": true,
     "rt": false,
-    "resolution": "4K",
+    "resolution": "1440p to 4K PSSR2",
     "fps": "60fps",
     "modes": [
       {
         "name": "performance pro",
-        "description": "4K at 60fps. Exclusive to PS5 Pro."
+        "description": "1440p to 4K PSSR2 at 60fps. Exclusive to PS5 Pro."
       },
       {
         "name": "quality",
@@ -2745,7 +2745,8 @@
         "description": "1080p at 60fps."
       }
     ],
-    "extraInfo": "Performance pro mode arrived with the Endless Ragnarok expansion, but is also usable in the base game. It combines the 4K output of quality mode, with the 60fps of performance mode. Performance pro mode therefore makes these legacy modes redundant, especially as it even renders a slightly more stable image than quality mode. Though thankfully, all modes are essentially locked to their framerate target on Pro (base PS5 has the legacy modes, but its performance mode can suffer minor dips)."
+    "extraInfo": "Performance pro mode arrived with the Endless Ragnarok expansion, but is also usable in the base game. It takes the 60fps of performance mode and uses PSSR2 upscaling to render a very sharp, 4K-like image seen in quality mode. Performance pro mode therefore makes these legacy modes redundant, especially as it even renders a slightly more stable image than quality mode (most likely due to PSSR2, which consistently renders a clean and stable image across Pro titles which use it).",
+    "extraInfo2": "Fortunately, all modes on Pro are essentially locked to their framerate target (at least in early sections). Finally, base PS5 only has the legacy modes, but its performance mode can suffer minor dips that fortunately remain within the VRR window."
   },
   {
     "name": "Grand Theft Auto 6",
