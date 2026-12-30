@@ -807,7 +807,7 @@
     "rt": false,
     "resolution": "1085p to 1620p PSSR2",
     "fps": "60fps",
-    "extraInfo": "Pro is 1085p to 1620p PSSR2, whereas base PS5 is 945p to 1260p FSR3. Between the slighter higher internal res, higher output res, and much superior upscaler, Pro renders a sharper, cleaner, and more stable image. This is especially noticable in motion, license plates, sub-pixel elements like railings, foliage, etc. Additionally, while both consoles target 60fps, Pro is more stable, though both stay well within VRR range in even the most intense scenarios (1-7fps dips). There's also little to no difference between consoles regarding graphics settings (e.g. both use cube maps for car reflections)."
+    "extraInfo": "Pro is 1085p to 1620p PSSR2, whereas base PS5 is 945p to 1260p FSR3. Between the slighter higher internal res, higher upscaled res, and much superior upscaler, Pro renders a sharper, cleaner, and more stable image. This is especially noticable in motion, license plates, sub-pixel elements like railings, foliage, etc. Additionally, while both consoles target 60fps, Pro is more stable, though both stay well within VRR range in even the most intense scenarios (1-7fps dips). There's also little to no difference between consoles regarding graphics settings (e.g. both use cube maps for car reflections)."
   },
   {
     "name": "Beast Of Reincarnation",
