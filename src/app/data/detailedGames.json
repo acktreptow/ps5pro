@@ -5751,7 +5751,8 @@
         "description": "1440p to 4K PSSR2 at a locked 60fps, or usually around 70fps with VRR. Base PS5's fidelity mode level of RT quality."
       }
     ],
-    "extraInfo": "Fidelity Pro is sharper/more stable than Performance Pro, but PSSR2 in Performance Pro still resolves more detail than the upscaler seen in any base PS5 mode. Fidelity Pro RT key light shadows now includes very distant buildings, RT reflections are full resolution (50% in Performance Pro) and RTAO has more contact shadows, adding depth to assets all over the screen. RT types can be toggled on/off which affects VRR framerate approx +- 10. Draw distance/distant reflections are also improved over Performance Pro (which is at base PS5 Fidelity mode), e.g. more onscreen distant objects like trees. Graphics settings are equivalent to PC's high/very high."
+    "extraInfo": "Fidelity Pro is sharper/more stable than Performance Pro, but PSSR2 in Performance Pro still resolves more detail and is more stable than either ITGI or QSSR in any base PS5 mode. Though, QSSR does help to close the gap with PSSR2, particularly in image stability in base PS5 performance mode, at the cost of a slightly less stable 60fps compared to ITGI.",
+    "extraInfo2": "Fidelity Pro RT key light shadows now include very distant buildings, RT reflections are full resolution (50% in Performance Pro) and RTAO has more contact shadows, adding depth to assets all over the screen. RT types can be toggled on/off which affects VRR framerate approx +- 10. Draw distance/distant reflections are also improved over Performance Pro (which is at base PS5 Fidelity mode), e.g. more onscreen distant objects like trees."
   },
   {
     "name": "Spider-Man: Miles Morales",
