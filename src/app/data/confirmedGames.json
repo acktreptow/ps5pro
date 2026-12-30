@@ -36,18 +36,6 @@
     "metacritic": 0
   },
   {
-    "name": "Anima: Song From Abyss",
-    "id": "ASFTA",
-    "genre": "Action RPG",
-    "developer": "Anima Project",
-    "publisher": "Anima Publishing",
-    "psStudios": false,
-    "psvr2": false,
-    "release": "2027",
-    "hasShipped": false,
-    "metacritic": 0
-  },
-  {
     "name": "Iron Man",
     "id": "Iron Man",
     "genre": "Cinematic Action-Adventure",
